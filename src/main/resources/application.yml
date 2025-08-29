@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: bfh-java-qualifier
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web.reactive.function.client: INFO
+
+bfh:
+  name: "Yashwant Balaji"
+  regNo: "22BRS1007"
+  email: "yashwantbalaji09@gmail.com"
