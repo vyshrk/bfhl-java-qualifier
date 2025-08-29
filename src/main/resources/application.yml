@@ -8,6 +8,6 @@ logging:
     org.springframework.web.reactive.function.client: INFO
 
 bfh:
-  name: "Yashwant Balaji"
-  regNo: "22BRS1007"
-  email: "yashwantbalaji09@gmail.com"
+  name: "Vaishnavi Rajendrakumar"
+  regNo: "22BPS1097"
+  email: "vaishnavi.rajendrakumar@gmail.com"
